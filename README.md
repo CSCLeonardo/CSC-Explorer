@@ -68,10 +68,16 @@ Outros modelos não são reconhecidos, e o programa não envia nada para eles.
 
 **Requisitos:** Windows 11 de 64 bits. FPS, temperatura e consumo da CPU só aparecem com permissão de administrador, exigência do Windows. A temperatura e o consumo da CPU também usam o driver PawnIO, que é opcional.
 
+## 🔄 Atualizações
+
+Ao abrir e uma vez por dia, o programa consulta esta página para saber se há uma versão nova e avisa. Ele não faz isso com um jogo aberto, e nada é instalado sem você clicar. Em **Configurações** dá para procurar na hora ou desligar a busca.
+
+O arquivo baixado só é executado se tiver exatamente o tamanho e o SHA-256 publicados pelo GitHub.
+
 ## 🔒 Privacidade
 
 - Sem conta, sem anúncios e sem coleta de dados.
-- O programa não se conecta à internet.
+- A única conexão é com o GitHub, para saber se há versão nova, e a busca automática pode ser desligada.
 - No teste de Hz, nada do que você digita é guardado: a conta usa só o tempo entre os toques.
 - Os ajustes ficam na pasta do programa, no seu computador.
 
@@ -83,7 +89,7 @@ Outros modelos não são reconhecidos, e o programa não envia nada para eles.
 
 <details><summary><b>Por que o teclado não mostra a carga no cabo?</b></summary><br>No cabo, o AULA F75 HE não informa a porcentagem. O programa mostra uma estimativa do tempo de carga.</details>
 
-<details><summary><b>Como recebo uma versão nova?</b></summary><br>Baixe o instalador novo nesta página e execute por cima. Seus ajustes continuam.</details>
+<details><summary><b>Como recebo uma versão nova?</b></summary><br>O programa avisa. Em <b>Configurações</b>, clique em <b>Baixar e instalar</b>. A versão 1.0 ainda não avisa: baixe o instalador novo nesta página e execute por cima. Seus ajustes continuam.</details>
 
 <details><summary><b>Como desinstalo?</b></summary><br>Nas <b>Configurações do Windows</b>, em <b>Aplicativos</b>. O desinstalador pergunta se você quer apagar também os ajustes.</details>
 
