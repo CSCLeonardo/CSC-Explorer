@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-22D3EE?style=for-the-badge" alt="Grátis">
 </p>
 
-<p align="center"><b><a href="../../releases/latest">⬇️ Baixar a versão mais recente</a></b> · <a href="../../issues/new">🐞 Contar um problema</a> · <a href="CREDITOS.md">💜 Créditos</a></p>
+<p align="center"><b><a href="../../releases">📝 Ver as atualizações</a></b> · <a href="../../issues/new">🐞 Contar um problema</a> · <a href="CREDITOS.md">💜 Créditos</a></p>
 
 O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e mouse sem os programas dos fabricantes.
 
@@ -62,22 +62,17 @@ Outros modelos não são reconhecidos, e o programa não envia nada para eles.
 > [!IMPORTANT]
 > Este é um projeto independente, sem ligação com a AULA ou a Redragon. O programa grava ajustes na memória do teclado e do mouse, como os programas dos fabricantes, e **não tem função de atualizar firmware**. Antes da primeira gravação, ele guarda uma cópia do que estava no aparelho. O uso é por sua conta.
 
-## 📦 Como instalar
+## 📦 Requisitos
 
-1. Abra a [página da versão mais recente](../../releases/latest) e baixe o arquivo **CSC Explorer Installer**.
-2. Execute o instalador. Ele **não pede privilégio de administrador**.
-3. Aceite a pasta sugerida ou clique em **Procurar** para escolher outra.
+Os instaladores não estão mais disponíveis para baixar aqui. Esta página mostra o que mudou em cada versão.
 
-> [!NOTE]
-> O instalador não tem assinatura digital, então o Windows pode mostrar "O Windows protegeu o computador". Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**. Para conferir o arquivo, compare o SHA-256 dele com o que o GitHub mostra na versão.
-
-**Requisitos:** Windows 11 de 64 bits. FPS, temperatura e consumo da CPU só aparecem com permissão de administrador, exigência do Windows. A temperatura e o consumo da CPU também usam o driver PawnIO, que é opcional.
+Windows 11 de 64 bits. FPS, temperatura e consumo da CPU só aparecem com permissão de administrador, exigência do Windows. A temperatura e o consumo da CPU também usam o driver PawnIO, que é opcional.
 
 ## 🔄 Atualizações
 
-Ao abrir e uma vez por dia, o programa consulta esta página para saber se há uma versão nova e avisa. Ele não faz isso com um jogo aberto, e nada é instalado sem você clicar. Em **Configurações** dá para procurar na hora ou desligar a busca.
+As mudanças de cada versão ficam em [Atualizações](../../releases), só com as notas.
 
-O arquivo baixado só é executado se tiver exatamente o tamanho e o SHA-256 publicados pelo GitHub.
+Ao abrir e uma vez por dia, o programa consulta esta página para saber se há uma versão nova e avisa. Ele não faz isso com um jogo aberto. Em **Configurações** dá para procurar na hora ou desligar a busca.
 
 ## 🔒 Privacidade
 
@@ -93,8 +88,6 @@ O arquivo baixado só é executado se tiver exatamente o tamanho e o SHA-256 pub
 <details><summary><b>Posso usar junto com o programa do fabricante?</b></summary><br>Melhor não ao mesmo tempo. Os dois podem gravar no aparelho e um desfazer o ajuste do outro.</details>
 
 <details><summary><b>Por que o teclado não mostra a carga no cabo?</b></summary><br>No cabo, o AULA F75 HE não informa a porcentagem. O programa mostra uma estimativa do tempo de carga.</details>
-
-<details><summary><b>Como recebo uma versão nova?</b></summary><br>O programa avisa. Em <b>Configurações</b>, clique em <b>Baixar e instalar</b>. A versão 1.0 ainda não avisa: baixe o instalador novo nesta página e execute por cima. Seus ajustes continuam.</details>
 
 <details><summary><b>Como desinstalo?</b></summary><br>Nas <b>Configurações do Windows</b>, em <b>Aplicativos</b>. O desinstalador pergunta se você quer apagar também os ajustes.</details>
 
