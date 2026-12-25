@@ -39,11 +39,6 @@ O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e
   <img src="imagens/headset.png" width="49%" alt="Página do headset">
 </p>
 
-<p align="center">
-  <img src="imagens/viserion.png" width="49%" alt="Central de controle do Redragon Viserion">
-  <img src="imagens/ryu.png" width="49%" alt="Central de controle do Redragon Ryu">
-</p>
-
 <p align="center"><sub>Telas do programa com valores de exemplo.</sub></p>
 
 <img src="imagens/linha.svg" width="100%" height="4" alt="">
