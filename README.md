@@ -19,10 +19,11 @@ O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e
 | | |
 |---|---|
 | 🎮 **Overlay nos jogos** | FPS, tempo de quadro, CPU, placa de vídeo e memória, com as métricas, as cores e a posição que você escolher. |
-| ⌨️ **Teclado** | Iluminação com prévia animada, profundidade das teclas, Rapid Trigger, SOCD, funções e macros. |
-| ⏱️ **Teste de Hz** | Mede a taxa de resposta real do teclado e acende na tela as teclas que você aperta. |
-| 🖱️ **Mouse** | Estágios de DPI, taxa de resposta, luz e função de cada botão. |
-| 🎧 **Headset** | Mantém ligado o headset que se desliga sozinho e mostra a carga pelo Bluetooth. |
+| ⌨️ **Teclado** | Iluminação com prévia animada e, no AULA F75 HE, profundidade das teclas, Rapid Trigger, SOCD, funções e macros. |
+| ⏱️ **Teste de Hz** | Mede a taxa de resposta real do teclado e do mouse e acende na tela as teclas que você aperta. |
+| 🖱️ **Mouse** | Estágios de DPI, taxa de resposta, luz, função de cada botão, macros e repetição de tecla ou clique. |
+| ↩️ **Padrão de fábrica** | Desfaz os ajustes do teclado e do mouse sem mexer no firmware. |
+| 🎧 **Headset** | Depois de 5 minutos de silêncio, toca um som baixo para o headset não se desligar, e mostra a carga pelo Bluetooth. |
 | 🔋 **Bateria** | Carga e uma estimativa do tempo que falta, aprendida com o seu uso. |
 
 <p align="center">
@@ -38,6 +39,11 @@ O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e
   <img src="imagens/headset.png" width="49%" alt="Página do headset">
 </p>
 
+<p align="center">
+  <img src="imagens/viserion.png" width="49%" alt="Central de controle do Redragon Viserion">
+  <img src="imagens/ryu.png" width="49%" alt="Central de controle do Redragon Ryu">
+</p>
+
 <p align="center"><sub>Telas do programa com valores de exemplo.</sub></p>
 
 <img src="imagens/linha.svg" width="100%" height="4" alt="">
@@ -50,7 +56,11 @@ O monitoramento funciona em qualquer PC com Windows 11. Os ajustes valem **só p
 |---|---|---|
 | **AULA F75 HE** | No cabo ou no receptor 2.4 | No receptor e no Bluetooth |
 | **Redragon Storm Pro M808-KS** | No cabo ou no receptor | Sim |
+| **Redragon Infernal Ryu ID711** | No cabo | Não tem |
+| **Redragon Infernal Dragon Viserion ID582** | No cabo: luz e taxa de resposta | Não tem |
 | **Redragon Zeus Pro H510-PRO** | Permanecer ligado | Só pelo Bluetooth |
+
+O **Redragon Cobra M711** também é reconhecido, mas em caráter experimental: foi feito a partir do programa oficial e nunca foi testado em um mouse de verdade.
 
 Outros modelos não são reconhecidos, e o programa não envia nada para eles.
 
