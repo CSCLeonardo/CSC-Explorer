@@ -89,6 +89,8 @@ Ao abrir e uma vez por dia, o programa consulta esta página para saber se há u
 
 <details><summary><b>Por que o teclado não mostra a carga no cabo?</b></summary><br>No cabo, o AULA F75 HE não informa a porcentagem. O programa mostra uma estimativa do tempo de carga.</details>
 
+<details><summary><b>Por que aparece que a saída do headset está ocupada?</b></summary><br>Outro programa pegou o headset só para ele, mesmo sem tocar nada. Isso é comum com o VoiceMeeter e pode voltar quando o receptor troca de porta USB. Desde a versão 1.9.4, o CSC Explorer toca o aviso por dentro do VoiceMeeter quando uma entrada virtual dele vai só para o headset.<br><br>Se a mensagem continuar, abra as propriedades do headset no painel <b>Som</b> do Windows e, na aba <b>Avançado</b>, desmarque <b>Permitir a aplicativos assumir controle exclusivo deste dispositivo</b>. Depois, reinicie o programa que estava usando o headset.</details>
+
 <details><summary><b>Como desinstalo?</b></summary><br>Nas <b>Configurações do Windows</b>, em <b>Aplicativos</b>. O desinstalador pergunta se você quer apagar também os ajustes.</details>
 
 ## 🐞 Achou um problema?
