@@ -1,4 +1,4 @@
-<p align="center"><img src="imagens/banner.svg" alt="CSC Explorer: FPS nos jogos, teclado, mouse e headset em um lugar só" width="100%"></p>
+<p align="center"><img src="imagens/banner.svg" alt="CSC Explorer: FPS nos jogos, teclado, mouse, headset e PC Controller em um lugar só" width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows%2011-64%20bits-7A3FFF?style=for-the-badge" alt="Windows 11 de 64 bits">
@@ -8,7 +8,7 @@
 
 <p align="center"><b><a href="../../releases">📝 Ver as atualizações</a></b> · <a href="../../issues/new">🐞 Contar um problema</a> · <a href="CREDITOS.md">💜 Créditos</a></p>
 
-O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e mouse sem os programas dos fabricantes.
+O **CSC Explorer** mostra o desempenho do PC por cima do jogo, ajusta teclado e mouse sem os programas dos fabricantes e tem um painel de botões para controlar o PC.
 
 <p align="center"><img src="imagens/monitoramento.png" width="100%" alt="Monitoramento ao vivo, com FPS, tempo de quadro e uso de CPU, placa de vídeo e memória"></p>
 
@@ -24,8 +24,21 @@ O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e
 | 🖱️ **Mouse** | Estágios de DPI, taxa de resposta, luz, função de cada botão, macros e repetição de tecla ou clique. |
 | ↩️ **Padrão de fábrica** | Desfaz os ajustes do teclado e do mouse sem mexer no firmware. |
 | 🎧 **Headset** | Depois de 5 minutos de silêncio, toca um som baixo para o headset não se desligar, e mostra a carga pelo Bluetooth. |
+| 🎛️ **PC Controller** | Páginas de botões para atalhos, programas, música, volume de cada programa e Discord, com imagem, GIF e luz RGB. |
+| 🕹️ **Games** | Seus jogos da Steam com capa, abertos com um clique ou por um botão do PC Controller. |
+| 🔊 **Sons** | Páginas de sons do seu computador, com volume próprio e até duas saídas ao mesmo tempo. |
+| ⚡ **Modo jogo** | Fecha de uma vez os programas que você escolher, para sobrar memória para o jogo. |
 | 🔋 **Bateria** | Carga e uma estimativa do tempo que falta, aprendida com o seu uso. |
 
+<p align="center"><img src="imagens/controller.png" width="100%" alt="PC Controller com botões, barras de volume e luz RGB"></p>
+<p align="center">
+  <img src="imagens/games.png" width="49%" alt="Jogos da Steam instalados">
+  <img src="imagens/sons.png" width="49%" alt="Páginas de sons">
+</p>
+<p align="center">
+  <img src="imagens/modo-jogo.png" width="49%" alt="Modo jogo com os programas abertos">
+  <img src="imagens/headset.png" width="49%" alt="Página do headset">
+</p>
 <p align="center">
   <img src="imagens/iluminacao.png" width="49%" alt="Iluminação do teclado">
   <img src="imagens/teste-de-hz.png" width="49%" alt="Teste de Hz do teclado">
@@ -36,10 +49,9 @@ O **CSC Explorer** mostra o desempenho do PC por cima do jogo e ajusta teclado e
 </p>
 <p align="center">
   <img src="imagens/macros.png" width="49%" alt="Macros do teclado">
-  <img src="imagens/headset.png" width="49%" alt="Página do headset">
 </p>
 
-<p align="center"><sub>Telas do programa com valores de exemplo.</sub></p>
+<p align="center"><sub>Telas do programa com valores, jogos e programas de exemplo.</sub></p>
 
 <img src="imagens/linha.svg" width="100%" height="4" alt="">
 
@@ -52,7 +64,7 @@ O monitoramento funciona em qualquer PC com Windows 11. Os ajustes valem **só p
 | **AULA F75 HE** | No cabo ou no receptor 2.4 | No receptor e no Bluetooth |
 | **Redragon Storm Pro M808-KS** | No cabo ou no receptor | Sim |
 | **Redragon Infernal Ryu ID711** | No cabo | Não tem |
-| **Redragon Infernal Dragon Viserion ID582** | No cabo: luz e taxa de resposta | Não tem |
+| **Redragon Infernal Dragon Viserion ID582** | No cabo: luz, cor por tecla, perfis, funções e macros | Não tem |
 | **Redragon Zeus Pro H510-PRO** | Permanecer ligado | Só pelo Bluetooth |
 
 O **Redragon Cobra M711** também é reconhecido, mas em caráter experimental: foi feito a partir do programa oficial e nunca foi testado em um mouse de verdade.
@@ -77,7 +89,9 @@ Ao abrir e uma vez por dia, o programa consulta esta página para saber se há u
 ## 🔒 Privacidade
 
 - Sem conta, sem anúncios e sem coleta de dados.
-- A única conexão é com o GitHub, para saber se há versão nova, e a busca automática pode ser desligada.
+- O programa consulta o GitHub para saber se há versão nova, e a busca automática pode ser desligada.
+- A ligação com o Discord é opcional e usa a sua própria conta. As chaves ficam cifradas pelo Windows no seu computador.
+- A lista de jogos vem dos arquivos que a Steam já guarda no PC. Nada é enviado.
 - No teste de Hz, nada do que você digita é guardado: a conta usa só o tempo entre os toques.
 - Os ajustes ficam na pasta do programa, no seu computador.
 
