@@ -8,50 +8,183 @@
 
 <p align="center"><b><a href="../../releases">📝 Ver as atualizações</a></b> · <a href="../../issues/new">🐞 Contar um problema</a> · <a href="CREDITOS.md">💜 Créditos</a></p>
 
-O **CSC Explorer** mostra o desempenho do PC por cima do jogo, ajusta teclado e mouse sem os programas dos fabricantes e tem um painel de botões para controlar o PC.
+O **CSC Explorer** mostra o desempenho do PC por cima do jogo, ajusta teclado e mouse sem os programas dos fabricantes e tem um painel de botões para controlar o PC, que também funciona no celular.
 
-<p align="center"><img src="imagens/monitoramento.png" width="100%" alt="Monitoramento ao vivo, com FPS, tempo de quadro e uso de CPU, placa de vídeo e memória"></p>
+## 📚 Tópicos
+
+| Tópico | O que tem |
+|---|---|
+| **[🎮 Desempenho nos jogos](#topico-jogos)** | FPS, tempo de quadro, CPU, placa de vídeo e memória por cima do jogo e no painel ao vivo. |
+| **[⌨️ Teclado](#topico-teclado)** | Ajustes gravados no próprio teclado, só depois de clicar em Aplicar. Telas do AULA F75 HE. |
+| **[🖱️ Mouse](#topico-mouse)** | Telas do Redragon Storm Pro M808-KS. |
+| **[🎧 Headset e baterias](#topico-headset-e-baterias)** | O headset não se desliga sozinho, e a carga dos aparelhos fica à vista. |
+| **[🎛️ PC Controller](#topico-pc-controller)** | Páginas de botões para comandar o PC. |
+| **[🕹️ Games, Sons e Modo jogo](#topico-jogos-e-sons)** | O que você usa antes e durante a partida. |
+| **[📡 Música, Discord e live](#topico-musica-e-live)** | Os programas que ficam abertos junto com o jogo, comandados pelos botões. |
+| **[📱 CSC Controller no celular](#topico-celular)** | Os mesmos botões na tela de um celular Android, pela rede de casa ou pelo cabo. |
 
 <img src="imagens/linha.svg" width="100%" height="4" alt="">
 
-## ✨ O que ele faz
+<a id="topico-jogos"></a>
 
-| | |
-|---|---|
-| 🎮 **Overlay nos jogos** | FPS, tempo de quadro, CPU, placa de vídeo e memória, com as métricas, as cores e a posição que você escolher. |
-| ⌨️ **Teclado** | Iluminação com prévia animada, cor por tecla e, no AULA F75 HE, profundidade das teclas, Rapid Trigger, SOCD, funções e macros. |
-| ⏱️ **Teste de Hz** | Mede a taxa de resposta real do teclado e do mouse e acende na tela as teclas que você aperta. |
-| 🖱️ **Mouse** | Estágios de DPI, taxa de resposta, luz, função de cada botão, macros e repetição de tecla ou clique. |
-| ↩️ **Padrão de fábrica** | Desfaz os ajustes do teclado e do mouse sem mexer no firmware. |
-| 🎧 **Headset** | Depois de 5 minutos de silêncio, toca um som baixo para o headset não se desligar, e mostra a carga pelo Bluetooth. |
-| 🎛️ **PC Controller** | Páginas de botões para atalhos, programas, música, volume de cada programa e Discord, com imagem, GIF e luz RGB. |
-| 🕹️ **Games** | Seus jogos da Steam com capa, abertos com um clique ou por um botão do PC Controller. |
-| 🔊 **Sons** | Páginas de sons do seu computador, com volume próprio e até duas saídas ao mesmo tempo. |
-| ⚡ **Modo jogo** | Fecha de uma vez os programas que você escolher, para sobrar memória para o jogo. |
-| 🔋 **Bateria** | Carga e uma estimativa do tempo que falta, aprendida com o seu uso. |
+## 🎮 Desempenho nos jogos
 
-<p align="center"><img src="imagens/controller.png" width="100%" alt="PC Controller com botões, barras de volume e luz RGB"></p>
+FPS, tempo de quadro, CPU, placa de vídeo e memória por cima do jogo e no painel ao vivo.
+
+- Escolha e ordem das métricas, com ou sem gráfico.
+- Posição, tamanho, fundo, fonte e cores, com prévia na hora.
+- Atalho para mostrar ou esconder sem sair do jogo.
+
+<p align="center"><img src="imagens/jogos/ao-vivo.png" width="100%" alt="Monitoramento ao vivo, com FPS e uso das peças"></p>
 <p align="center">
-  <img src="imagens/games.png" width="49%" alt="Jogos da Steam instalados">
-  <img src="imagens/sons.png" width="49%" alt="Páginas de sons">
-</p>
-<p align="center">
-  <img src="imagens/modo-jogo.png" width="49%" alt="Modo jogo com os programas abertos">
-  <img src="imagens/headset.png" width="49%" alt="Página do headset">
-</p>
-<p align="center">
-  <img src="imagens/iluminacao.png" width="49%" alt="Iluminação do teclado">
-  <img src="imagens/teste-de-hz.png" width="49%" alt="Teste de Hz do teclado">
-</p>
-<p align="center">
-  <img src="imagens/mouse.png" width="49%" alt="Central de controle do mouse">
-  <img src="imagens/botoes.png" width="49%" alt="Função de cada botão do mouse">
-</p>
-<p align="center">
-  <img src="imagens/macros.png" width="49%" alt="Macros do teclado">
+  <img src="imagens/jogos/metricas.png" width="49%" alt="Escolha das métricas do overlay">
+  <img src="imagens/jogos/aparencia.png" width="49%" alt="Aparência do overlay">
 </p>
 
-<p align="center"><sub>Telas do programa com valores, jogos e programas de exemplo.</sub></p>
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-teclado"></a>
+
+## ⌨️ Teclado
+
+Ajustes gravados no próprio teclado, só depois de clicar em Aplicar. Telas do AULA F75 HE.
+
+- Efeitos de luz com prévia animada e cor por tecla.
+- Profundidade das teclas, Rapid Trigger, SOCD e taxa de resposta de até 8000 Hz.
+- Função de cada tecla e macros que tocam com o programa fechado.
+- Teste de Hz com você digitando e volta ao padrão de fábrica.
+
+<p align="center"><img src="imagens/teclado/central.png" width="100%" alt="Central de controle do teclado"></p>
+<p align="center">
+  <img src="imagens/teclado/iluminacao.png" width="49%" alt="Efeitos de iluminação">
+  <img src="imagens/teclado/cor-por-tecla.png" width="49%" alt="Cor por tecla">
+</p>
+<p align="center">
+  <img src="imagens/teclado/teclas.png" width="49%" alt="Profundidade, Rapid Trigger e SOCD">
+  <img src="imagens/teclado/funcoes.png" width="49%" alt="Função de cada tecla">
+</p>
+<p align="center">
+  <img src="imagens/teclado/macros.png" width="49%" alt="Editor de macros">
+  <img src="imagens/teclado/teste-de-hz.png" width="49%" alt="Teste de Hz">
+</p>
+
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-mouse"></a>
+
+## 🖱️ Mouse
+
+Telas do Redragon Storm Pro M808-KS.
+
+- Estágios de DPI com cor própria e taxa de resposta.
+- Luz do corpo e da roda.
+- Função de cada botão, macros e repetição de tecla ou clique.
+
+<p align="center">
+  <img src="imagens/mouse/central.png" width="49%" alt="Central de controle do mouse">
+  <img src="imagens/mouse/dpi.png" width="49%" alt="Estágios de DPI e taxa de resposta">
+</p>
+<p align="center">
+  <img src="imagens/mouse/iluminacao.png" width="49%" alt="Iluminação do mouse">
+  <img src="imagens/mouse/botoes.png" width="49%" alt="Função de cada botão">
+</p>
+
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-headset-e-baterias"></a>
+
+## 🎧 Headset e baterias
+
+O headset não se desliga sozinho, e a carga dos aparelhos fica à vista.
+
+- Depois de 5 minutos de silêncio, um som baixo mantém o headset ligado.
+- Carga do mouse, do teclado e do headset na barra de tarefas, com aparência ajustável.
+- Estimativa do tempo que falta, aprendida com o seu uso.
+
+<p align="center">
+  <img src="imagens/headset-e-baterias/headset.png" width="49%" alt="Página do headset">
+  <img src="imagens/headset-e-baterias/baterias.png" width="49%" alt="Baterias na barra de tarefas">
+</p>
+
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-pc-controller"></a>
+
+## 🎛️ PC Controller
+
+Páginas de botões para comandar o PC.
+
+- Páginas em guias, com botões de vários tamanhos, cor, ícone, imagem e GIF.
+- Atalhos, programas, sites, volume do PC ou de um programa e troca de página.
+- Botões com estado mudam de cor e ícone sozinhos, e a luz RGB tem 15 efeitos.
+
+<p align="center">
+  <img src="imagens/pc-controller/botoes.png" width="49%" alt="Páginas de botões em guias">
+  <img src="imagens/pc-controller/rgb.png" width="49%" alt="Luz RGB dos botões">
+</p>
+
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-jogos-e-sons"></a>
+
+## 🕹️ Games, Sons e Modo jogo
+
+O que você usa antes e durante a partida.
+
+- Jogos da Steam, Epic Games, GOG, Battle.net, Riot, Rockstar e Xbox em um lugar só.
+- Páginas com os seus sons, que também podem tocar no microfone.
+- Modo jogo, que pede para fechar os programas escolhidos.
+
+<p align="center"><img src="imagens/jogos-e-sons/games.png" width="100%" alt="Biblioteca de jogos"></p>
+<p align="center">
+  <img src="imagens/jogos-e-sons/sons.png" width="49%" alt="Páginas de sons">
+  <img src="imagens/jogos-e-sons/modo-jogo.png" width="49%" alt="Modo jogo">
+</p>
+
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-musica-e-live"></a>
+
+## 📡 Música, Discord e live
+
+Os programas que ficam abertos junto com o jogo, comandados pelos botões.
+
+- Spotify, Deezer e YouTube Music: tocar, trocar de faixa, volume e o nome da música no botão.
+- Discord: microfone e som.
+- OBS Studio: live, gravação, cenas, áudios e replay, com confirmação antes de iniciar ou parar.
+- Twitch: espectadores, seguidores, chat, clipe, marcador, enquete e raid.
+
+As ligações com o OBS Studio e a Twitch são novas e ainda estão em teste.
+
+<p align="center"><img src="imagens/musica-e-live/live.png" width="100%" alt="Botões do OBS Studio e da Twitch"></p>
+<p align="center">
+  <img src="imagens/musica-e-live/musica.png" width="49%" alt="Botões de música com a faixa">
+  <img src="imagens/musica-e-live/discord.png" width="49%" alt="Ligação com o Discord">
+</p>
+<p align="center">
+  <img src="imagens/musica-e-live/obs.png" width="49%" alt="Ligação com o OBS Studio">
+  <img src="imagens/musica-e-live/twitch.png" width="49%" alt="Ligação com a Twitch">
+</p>
+
+<img src="imagens/linha.svg" width="100%" height="4" alt="">
+
+<a id="topico-celular"></a>
+
+## 📱 CSC Controller no celular
+
+Os mesmos botões na tela de um celular Android, pela rede de casa ou pelo cabo.
+
+- Conexão cifrada, por IP ou QR Code, autorizada uma vez no PC.
+- A tecla afunda e vibra no toque, e a aparência vem do PC.
+- A confirmação de live e gravação também aparece no celular.
+
+<p align="center"><img src="imagens/celular/conectar.png" width="100%" alt="Página de conexão no PC"></p>
+<p align="center">
+  <img src="imagens/celular/botoes.png" width="49%" alt="Botões na tela do celular">
+  <img src="imagens/celular/confirmacao.png" width="49%" alt="Confirmação antes de iniciar a live">
+</p>
+
+<p align="center"><sub>Telas da versão 3.4, com valores, jogos, músicas e programas de exemplo.</sub></p>
 
 <img src="imagens/linha.svg" width="100%" height="4" alt="">
 
@@ -76,7 +209,7 @@ Outros modelos não são reconhecidos, e o programa não envia nada para eles.
 
 ## 📦 Requisitos
 
-Os instaladores não estão mais disponíveis para baixar aqui. Esta página mostra o que mudou em cada versão.
+Os instaladores e o aplicativo do celular não estão disponíveis para baixar aqui. Esta página mostra o que mudou em cada versão.
 
 Windows 11 de 64 bits. FPS, temperatura e consumo da CPU só aparecem com permissão de administrador, exigência do Windows. A temperatura e o consumo da CPU também usam o driver PawnIO, que é opcional.
 
@@ -91,7 +224,9 @@ Ao abrir e uma vez por dia, o programa consulta esta página para saber se há u
 - Sem conta, sem anúncios e sem coleta de dados.
 - O programa consulta o GitHub para saber se há versão nova, e a busca automática pode ser desligada.
 - A ligação com o Discord é opcional e usa a sua própria conta. As chaves ficam cifradas pelo Windows no seu computador.
-- A lista de jogos vem dos arquivos que a Steam já guarda no PC. Nada é enviado.
+- OBS Studio e Twitch também são opcionais. A senha do OBS e a permissão da Twitch ficam cifradas no seu computador, e o programa não recebe a senha da Twitch.
+- O celular só conecta depois de autorizado no PC, dentro da rede de casa ou pelo cabo.
+- A lista de jogos vem dos arquivos que as lojas já guardam no PC. Nada é enviado.
 - No teste de Hz, nada do que você digita é guardado: a conta usa só o tempo entre os toques.
 - Os ajustes ficam na pasta do programa, no seu computador.
 
