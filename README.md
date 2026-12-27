@@ -19,7 +19,7 @@ O **CSC Explorer** mostra o desempenho do PC por cima do jogo, ajusta teclado e 
 | | |
 |---|---|
 | 🎮 **Overlay nos jogos** | FPS, tempo de quadro, CPU, placa de vídeo e memória, com as métricas, as cores e a posição que você escolher. |
-| ⌨️ **Teclado** | Iluminação com prévia animada e, no AULA F75 HE, profundidade das teclas, Rapid Trigger, SOCD, funções e macros. |
+| ⌨️ **Teclado** | Iluminação com prévia animada, cor por tecla e, no AULA F75 HE, profundidade das teclas, Rapid Trigger, SOCD, funções e macros. |
 | ⏱️ **Teste de Hz** | Mede a taxa de resposta real do teclado e do mouse e acende na tela as teclas que você aperta. |
 | 🖱️ **Mouse** | Estágios de DPI, taxa de resposta, luz, função de cada botão, macros e repetição de tecla ou clique. |
 | ↩️ **Padrão de fábrica** | Desfaz os ajustes do teclado e do mouse sem mexer no firmware. |
